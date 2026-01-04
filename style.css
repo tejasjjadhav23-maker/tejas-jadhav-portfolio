@@ -1,0 +1,334 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #111827;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1f2933;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+nav {
+    background-color: #555;
+    text-align: center;
+    padding: 10px;
+}
+nav {
+    background-color: #555;
+    padding: 10px;
+}
+
+/* Flexbox Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background-color: #111827;
+    padding: 12px;
+}
+
+.navbar a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #2563eb;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 20px;
+    background-color: white;
+}
+
+section:nth-child(even) {
+    background-color: #f5f7fa;
+}
+
+section h2 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 30px;
+}
+
+footer {
+    text-align: center;
+background-color: black;
+
+    color: white;
+    padding: 10px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a {
+    color: #001bcc;
+}
+/* Section heading */
+.section-title {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 30px;
+}
+
+/* Projects Grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Project Card */
+.project-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(247, 245, 245, 0.973);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Resume Download Button */
+.resume-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover effect */
+.resume-btn:hover {
+    background-color: #1e40af;
+}
+
+a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ===== SKILLS SECTION (CSS GRID) ===== */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.skill-box {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #8d05cc;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.skill-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(255, 254, 254, 0.949);
+}
+
+/* Responsive (Mobile) */
+@media (max-width: 768px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== EDUCATION SECTION ===== */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.education-card {
+    background-color: #f0e9e9cf;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.education-card h4 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== ABOUT ME SECTION ===== */
+
+.about-container {
+    display: flex;
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+    align-items: center;
+}
+
+.about-text {
+    flex: 2;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.about-highlights {
+    flex: 1;
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.about-highlights ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-highlights li {
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+    }
+}
+ 
+/* ===== DARK MODE BUTTON ===== */
+.dark-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.dark-btn:hover {
+    background-color: #1e40af;
+}
+
+/* ===== DARK MODE STYLES ===== */
+.dark-mode {
+    background-color: #0f172a;
+    color: #e5e7eb;
+}
+
+.dark-mode section {
+    background-color: #1e293b;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4 {
+    color: #60a5fa;
+}
+
+.dark-mode a {
+    color: #93c5fd;
+}
+
+.dark-mode .education-card,
+.dark-mode .project-card,
+.dark-mode .about-highlights {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+/* Resume Button */
+.resume-btn-container {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.btn-resume:hover {
+    background-color: #db12d7;
+}
+
+.profile-photo {
+    width: 200px;
+    height: auto;
+    border-radius: 50%;
+    display: block;
+    margin: 20px auto;
+}
